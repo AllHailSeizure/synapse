@@ -1,0 +1,14 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  repository:
+    name: Repository
+    uses: AllHailSeizure/.github/.github/workflows/check-changes.yml@master
